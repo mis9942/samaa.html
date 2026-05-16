@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <title>Register - Join TAALAM</title>
+</head>
+<body background="32854E77-22A9-4AC4-84DF-858FA4369476.jpg">
+
+    <center>
+        <a href="index.html">Home</a> | 
+        <a href="register.html">Register Now</a> | 
+        <a href="contact.html">Contact Support</a>
+    </center>
+
+    <hr>
+
+    <h1>Seat Reservation Form (Strictly Limited to 20 Seats)</h1>
+    <p>Original Price was $89 — NOW IT IS COMPLETELY FREE! Submit your details right now so we can review your application and check availability. We will reply to your email with your confirmed session timing:</p>
+
+    <br>
+
+    <form action="mailto:Smaalma31@gmail.com" method="POST" enctype="text/plain">
+        
+        <p>
+            <label><b>Full Name:</b></label><br>
+            <input type="text" name="Full_Name" required size="40">
+        </p>
+
+        <p>
+            <label><b>Email Address (For Confirmation & Reply):</b></label><br>
+            <input type="email" name="_replyto" required size="40">
+        </p>
+
+        <p>
+            <label><b>WhatsApp / Mobile Number:</b></label><br>
+            <input type="tel" name="Phone_Number" required size="40">
+        </p>
+
+        <p>
+            <label><b>Choose Your Desired Learning Bundle:</b></label><br>
+            <select name="Selected_Bundle">
+                <option value="Web Development Bundle">Web Development Bundle</option>
+                <option value="Systems Management Bundle">Systems Management & IT Bundle</option>
+                <option value="Digital Creativity Bundle">Digital Creativity & Design Bundle</option>
+            </select>
+        </p>
+
+        <p>
+            <label><b>Preferred Training Date & Time:</b></label><br>
+            <input type="datetime-local" name="Preferred_Time" required>
+        </p>
+
+        <p>
+            <label><b>Additional Notes / Tell us why we should accept your application:</b></label><br>
+            <textarea name="User_Notes" rows="5" cols="42" placeholder="Write any special requests or information here..."></textarea>
+        </p>
+
+        <br>
+        <input type="submit" value="Submit Application & Check Availability">
+    </form>
+
+</body>
+</html>
